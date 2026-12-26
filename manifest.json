@@ -1,0 +1,32 @@
+{
+"id": "./Market%20Scary.html",
+"name": "Market Scary",
+"short_name": "Market Scary",
+"description": "First-person VR supermarket survival game.",
+"start_url": "./Market%20Scary.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "landscape",
+"background_color": "#000000",
+"theme_color": "#e8701a",
+"icons": [
+{
+"src": "./Untitled8_20261226144024.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "./Untitled8_20261226143910.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "./Untitled8_20261226143910.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "maskable"
+}
+]
+}
